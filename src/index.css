@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --rp-bg: #FAF8F5;
+  --rp-surface: #FFFFFF;
+  --rp-surface-raised: #F5F2EC;
+  --rp-border: #E7E5E4;
+  --rp-ink-primary: #18181B;
+  --rp-ink-secondary: #57534E;
+  --rp-ink-muted: #78716C;
+  --rp-accent: #3730A3;
+  --rp-accent-hover: #4338CA;
+  --rp-accent-tint: #EEF2FF;
+  --rp-crimson: #BE123C;
+  --rp-forest: #15803D;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: 'IBM Plex Sans', Inter, system-ui, sans-serif;
+    background-color: var(--rp-bg);
+    color: var(--rp-ink-primary);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
