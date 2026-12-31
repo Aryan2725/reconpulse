@@ -1,5 +1,8 @@
 # ReconPulse — D2C Marketplace & Quick-Commerce Payout Auditor
 
+[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-GITHUB_PAGES-f59e0b?style=flat-square&logo=github&logoColor=09090b&labelColor=18181b)](https://aryan2725.github.io/reconpulse/)
+[![License: MIT](https://img.shields.io/badge/LICENSE-MIT-10b981?style=flat-square&labelColor=18181b)](./LICENSE)
+
 > **Forensic 3-way reconciliation workbench** for Indian D2C brands selling across **Amazon, Flipkart, Blinkit, Zepto, and Swiggy Instamart**. Audits every Order ID, PO, and SKU against contracted rate cards and WMS/GRN logs to catch silent margin leakage before marketplace claim windows expire.
 
 ---
